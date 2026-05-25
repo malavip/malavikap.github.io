@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Malavika Palupunuri | Data Engineer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Malavika Palupunuri</h1>
+    <p class="tagline">Data Engineer | Azure | Databricks | AWS </p>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm Malavika, a Data Engineer with hands-on experience in Azure Databricks, AWS, data pipeline orchestration and cloud-based data solutions. I enjoy turning complex data challenges into clean, automated workflows that power analytics and business intelligence.</p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <span class="skill-tag">Azure Databricks</span>
+      <span class="skill-tag">Azure Data Factory</span>
+      <span class="skill-tag">PySpark</span>
+      <span class="skill-tag">Delta Lake</span>
+      <span class="skill-tag">AWS</span>
+      <span class="skill-tag">Python</span>
+      <span class="skill-tag">SQL</span>
+      <span class="skill-tag">Medallion Architecture</span>
+      <span class="skill-tag">SCD Type 2</span>
+      <span class="skill-tag">REST APIs</span>
+      <span class="skill-tag">Azure Data Lake Storage</span>
+      <span class="skill-tag">Databricks Workflows</span>
+      <span class="skill-tag">FastAPI</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+
+      <!-- RETAIL PROJECT -->
+      <div class="project-card featured">
+        <div class="project-badge">Featured Project</div>
+        <h3>Azure Retail Data Engineering Pipeline</h3>
+        <p class="project-summary">End-to-end retail data engineering pipeline on Azure using ADF, Databricks, and Delta Lake — built with medallion architecture, SCD2, and three distinct ingestion patterns.</p>
+        
+        <div class="project-section">
+          <h4>What I Built</h4>
+          <ul>
+            <li>Implemented <strong>3 ingestion patterns</strong>: SQL batch, REST API with pagination & auth tokens, and event-driven file ingestion</li>
+            <li>Built a custom <strong>FastAPI POS service</strong> to simulate real-time transactional data</li>
+            <li>Designed <strong>SCD Type 2</strong> dimensions with hash-based surrogate keys for full history tracking</li>
+            <li>Orchestrated <strong>cadence-optimized jobs</strong> (daily, 6-hourly, 30-min) balancing cost vs data freshness</li>
+            <li>Built <strong>4 Gold-layer tables</strong> serving retail KPIs for business reporting</li>
+          </ul>
+        </div>
+
+        <div class="project-section">
+          <h4>Tech Stack</h4>
+          <div class="tech-tags">
+            <span class="tech-tag">Azure Databricks</span>
+            <span class="tech-tag">Azure Data Factory</span>
+            <span class="tech-tag">PySpark</span>
+            <span class="tech-tag">Delta Lake</span>
+            <span class="tech-tag">ADLS Gen2</span>
+            <span class="tech-tag">FastAPI</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">SQL</span>
+          </div>
+        </div>
+
+        <div class="project-section">
+          <h4>Results</h4>
+          <ul>
+            <li>Processed 5,000+ transactions across 4 ingestion patterns</li>
+            <li>Bronze → Gold latency: ~35 minutes end-to-end</li>
+            <li>SCD2 tracks 7 customer attributes with full history</li>
+            <li>4 business-ready Gold tables serving retail KPIs</li>
+          </ul>
+        </div>
+
+        <div class="project-links">
+          <a href="https://github.com/malavip/retail_project_azure_databricks" target="_blank" class="btn btn-primary">View on GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email : pmalavika2603@gmail.com</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Malavika.</p>
+  </footer>
+
+</body>
+</html>
